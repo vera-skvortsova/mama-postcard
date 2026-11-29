@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мамочке ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Фон с сердечками -->
+  <div class="hearts-bg"></div>
+
+  <!-- ========== СЛАЙД 1 ========== -->
+  <section class="slide active" id="slide1">
+    <div class="photo-hero">
+      <img src="image1.jpg" alt="Мама">
+    </div>
+    <h1 class="main-title">Мамочка,<br>с Днём матери!</h1>
+    <p class="hero-subtitle">Самому дорогому человеку на свете 🌷</p>
+    <button class="btn" onclick="nextSlide()">Нажми сюда, мами 💖</button>
+  </section>
+
+  <!-- ========== СЛАЙД 2 ========== -->
+  <section class="slide" id="slide2">
+    <div class="floating-photos">
+      <img src="image2.jpg" alt="Мы" class="float-photo p1">
+      <img src="image3.jpg" alt="Мы" class="float-photo p2">
+      <img src="image4.jpg" alt="Мы" class="float-photo p3">
+    </div>
+    <div class="content-center">
+      <h2 class="slide-title">Мамочка моя 💕</h2>
+      <p class="text">
+        Я так горжусь тобой — твоей силой, добротой и сердцем,
+        которое вмещает весь мир.
+      </p>
+      <p class="text">
+        Я безумно люблю тебя и бесконечно счастлива,
+        что именно ты — моя мама. Нет на свете человека
+        ближе и роднее тебя. 🌸
+      </p>
+      <button class="btn" onclick="nextSlide()">А теперь жми сюда 💌</button>
+    </div>
+  </section>
+
+  <!-- ========== СЛАЙД 3 ========== -->
+  <section class="slide" id="slide3">
+    <div class="floating-photos">
+      <img src="image5.jpg" alt="Мы" class="float-photo p1">
+      <img src="image6.jpg" alt="Мы" class="float-photo p2">
+      <img src="image7.jpg" alt="Мы" class="float-photo p3">
+    </div>
+    <div class="content-center">
+      <h2 class="slide-title">Ты — моё чудо ✨</h2>
+      <p class="text">
+        Ты научила меня любить, верить и не сдаваться.
+        Каждый твой совет — как тёплый свет в темноте,
+        каждая улыбка — как солнце.
+      </p>
+      <p class="text">
+        Спасибо за терпение, за нежность, за то,
+        что ты всегда рядом — даже когда далеко.
+      </p>
+      <blockquote class="quote">
+        «Руки матерей сотканы из нежности — дети спят на них спокойным сном.»
+        <cite>— Виктор Гюго</cite>
+      </blockquote>
+      <button class="btn" onclick="nextSlide()">Дальше ➜</button>
+    </div>
+  </section>
+
+  <!-- ========== СЛАЙД 4 ========== -->
+  <section class="slide" id="slide4">
+    <div class="floating-photos">
+      <img src="image8.jpg" alt="Мы" class="float-photo p1">
+      <img src="image9.jpg" alt="Мы" class="float-photo p2">
+      <img src="image10.jpg" alt="Мы" class="float-photo p3">
+      <img src="image11.jpg" alt="Мы" class="float-photo p4">
+    </div>
+    <div class="content-center">
+      <h2 class="slide-title final-title">Спасибо, что ты есть, мама! ❤️</h2>
+      <p class="text final-text">
+        Ты — мой дом, моя опора и моё самое большое счастье.
+        Я люблю тебя больше всех слов на свете.
+      </p>
+      <p class="heart-line">💖 🌷 💐 🌸 💕</p>
+      <button class="btn btn-love" onclick="showLove()">Я тебя люблю 💝</button>
+      <div id="loveMessage" class="love-message">
+        <p>💖 Я тебя очень-очень люблю, мамочка! 💖</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
